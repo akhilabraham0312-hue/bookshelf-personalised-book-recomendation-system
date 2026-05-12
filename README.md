@@ -1,10 +1,9 @@
-# 📚 Book Recommender
+# Book Recommender
 
 A Flask-based book recommendation system powered by a Goodreads dataset with content-based, collaborative, and hybrid recommendation algorithms.
 
 ---
-
-## 🗂️ Project Structure
+🗂️ Project Structure
 
 ```
 book_recommender/
@@ -108,7 +107,7 @@ python scripts/load_csv.py --csv data/goodreads_books_dataset.csv --limit 1000
 
 ---
 
-## 👤 Step 5 — Create admin user
+ 5 — Create admin user
 
 ```bash
 python scripts/create_admin.py
@@ -117,8 +116,7 @@ python scripts/create_admin.py
 Follow the prompts to set a username, email, and password.
 
 ---
-
-## 🚀 Step 6 — Run the app
+Step 6 — Run the app
 
 ```bash
 python run.py
@@ -128,7 +126,7 @@ Open [http://localhost:5000](http://localhost:5000)
 
 ---
 
-## 🔌 MySQL Workbench — Verifying the connection
+##MySQL Workbench — Verifying the connection
 
 After loading data, verify in Workbench:
 
@@ -163,7 +161,7 @@ SELECT name, COUNT(bg.book_id) as total FROM genres g
 
 ---
 
-## 🤖 Recommendation Algorithms
+##Recommendation Algorithms
 
 | User rating count | Algorithm used |
 |-------------------|----------------|
@@ -173,7 +171,7 @@ SELECT name, COUNT(bg.book_id) as total FROM genres g
 
 ---
 
-## 🐛 Common Issues
+##Common Issues
 
 **`ModuleNotFoundError: No module named 'app'`**
 → Run all scripts from the project root: `cd book_recommender && python scripts/load_csv.py`
